@@ -14,6 +14,7 @@ import java.util.List;
 final class KasPagerAdapter extends RecyclerView.Adapter<KasPagerAdapter.Holder> {
     interface PilihTransaksi {
         void buka(Transaksi item);
+        void konfirmasiHapus(Transaksi item);
     }
 
     private List<Transaksi> daftar;
@@ -90,8 +91,15 @@ final class KasPagerAdapter extends RecyclerView.Adapter<KasPagerAdapter.Holder>
             TextView row = (TextView) holder.itemView;
             int jenis = item.jenis == Transaksi.Jenis.MASUK ? R.string.incoming : R.string.outgoing;
             row.setText(row.getResources().getString(R.string.row, item.namaWarga, item.noRumah,
-                    row.getResources().getString(jenis), KasCalculator.formatRupiah(item.nominal), item.tanggal));
+                    row.getResources().getString(jenis), KasCalculator.formatRupiah(item.nominal), item.tanggal,
+                    item.kategori, row.getResources().getString(item.lunas ? R.string.paid : R.string.unpaid)));
             row.setOnClickListener(v -> pilihan.buka(item));
+            // Ikat menu ke transaksi, karena posisi baris dapat berubah setelah diurutkan.
+            row.setOnCreateContextMenuListener((menu, view, info) ->
+                    menu.add(R.string.delete).setOnMenuItemClickListener(action -> {
+                        pilihan.konfirmasiHapus(item);
+                        return true;
+                    }));
         }
     }
 }

@@ -8,6 +8,11 @@ public final class TransaksiRepository {
     private final ArrayList<Transaksi> transaksi = new ArrayList<>();
 
     private TransaksiRepository() {
+        reset();
+    }
+
+    public void reset() {
+        transaksi.clear();
         transaksi.add(new Transaksi("1", "Rina", "A-01", 50000, Transaksi.Jenis.MASUK,
                 "Kebersihan", true, true, "01/11/2026"));
         transaksi.add(new Transaksi("2", "Budi", "A-02", 75000, Transaksi.Jenis.MASUK,
@@ -29,5 +34,9 @@ public final class TransaksiRepository {
     public List<Transaksi> semua() {
         // Salinan daftar menjaga isi repository saat dibaca oleh layar utama.
         return new ArrayList<>(transaksi);
+    }
+
+    public void hapus(String id) {
+        transaksi.removeIf(item -> item.id.equals(id));
     }
 }

@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/sort_action" android:title="@string/sort"
+        app:showAsAction="ifRoom|withText" />
+    <item android:id="@+id/reset_action" android:title="@string/reset"
+        app:showAsAction="never" />
+</menu>
