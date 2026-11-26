@@ -1,3 +1,42 @@
 <resources>
     <string name="app_name">KasRT</string>
+    <string name="about">Tentang</string>
+    <string name="detail">Detail transaksi</string>
+    <string name="add">Tambah transaksi</string>
+    <string name="summary">Ringkasan</string>
+    <string name="transactions">Transaksi</string>
+    <string name="name">Nama warga</string>
+    <string name="house">Nomor rumah</string>
+    <string name="amount">Nominal (Rp)</string>
+    <string name="incoming">Masuk</string>
+    <string name="outgoing">Keluar</string>
+    <string name="category">Kategori</string>
+    <string name="paid">Lunas</string>
+    <string name="unpaid">Belum lunas</string>
+    <string name="regular">Iuran rutin</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="date">Pilih tanggal · %1$s</string>
+    <string name="save">Simpan</string>
+    <string name="required">Wajib diisi</string>
+    <string name="invalid">Masukkan nominal positif dalam rentang bilangan long</string>
+    <string name="balance">Saldo kas</string>
+    <string name="income">Total masuk</string>
+    <string name="expense">Total keluar</string>
+    <string name="row">%1$s · %2$s\n%3$s · %4$s · %5$s</string>
+    <string name="share">Bagikan</string>
+    <string name="dial">Telepon Bendahara</string>
+    <string name="receipt">Bukti transaksi kas RT\n\nID: %1$s\nNama warga: %2$s\nNomor rumah: %3$s\nTanggal: %4$s\nJenis: %5$s\nKategori: %6$s\nNominal: %7$s\nStatus: %8$s\nIuran rutin: %9$s</string>
+    <string name="source">Lihat Source Code</string>
+    <string name="author">Nama: [Nama mahasiswa]</string>
+    <string name="student">NIM: [NIM mahasiswa]</string>
+    <string name="logo">Logo KasRT</string>
+    <string name="toast_logo">KasRT · Pencatat kas RT</string>
+    <string name="no_handler">Aplikasi untuk tindakan ini tidak tersedia</string>
+    <string-array name="kategori">
+        <item>Kebersihan</item>
+        <item>Keamanan</item>
+        <item>Sosial</item>
+        <item>Lainnya</item>
+    </string-array>
 </resources>
