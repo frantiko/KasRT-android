@@ -11,22 +11,19 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/name"
-            android:inputType="textPersonName"
-            android:singleLine="true" />
+            android:inputType="textPersonName" />
         <EditText
             android:id="@+id/rumah"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/house"
-            android:inputType="text"
-            android:singleLine="true" />
+            android:inputType="text" />
         <EditText
             android:id="@+id/nominal"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/amount"
-            android:inputType="number"
-            android:singleLine="true" />
+            android:inputType="number" />
         <RadioGroup
             android:id="@+id/jenis"
             android:layout_width="match_parent"
