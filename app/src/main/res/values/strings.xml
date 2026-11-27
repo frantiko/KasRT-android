@@ -41,8 +41,8 @@
     <string name="dial">Telepon Bendahara</string>
     <string name="receipt">Bukti transaksi kas RT\n\nID: %1$s\nNama warga: %2$s\nNomor rumah: %3$s\nTanggal: %4$s\nJenis: %5$s\nKategori: %6$s\nNominal: %7$s\nStatus: %8$s\nIuran rutin: %9$s</string>
     <string name="source">Lihat Source Code</string>
-    <string name="author">Nama: [Nama mahasiswa]</string>
-    <string name="student">NIM: [NIM mahasiswa]</string>
+    <string name="author">Nama: Frantiko Bisno Q</string>
+    <string name="student">NIM: 230401010052</string>
     <string name="logo">Logo KasRT</string>
     <string name="toast_logo">KasRT · Pencatat kas RT</string>
     <string name="no_handler">Aplikasi untuk tindakan ini tidak tersedia</string>
